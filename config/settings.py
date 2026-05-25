@@ -26,3 +26,6 @@ WAKE_WORD_2 = os.getenv(
     "WAKE_WORD_2",
     "hey friday"
 )
+DEFAULT_USER_ID = os.getenv(
+    "DEFAULT_USER_ID"
+)

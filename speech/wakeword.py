@@ -1,10 +1,5 @@
 from speech.listener import listen
 
-from config.settings import (
-    WAKE_WORD_1,
-    WAKE_WORD_2
-)
-
 
 def wait_for_wake_word():
 
@@ -19,7 +14,19 @@ def wait_for_wake_word():
         if not text:
             continue
 
-        if WAKE_WORD_1 in text:
+        text = text.lower()
+
+        print(
+            f"\nWake Word Check: {text}"
+        )
+
+        # JARVIS
+
+        if (
+            "jarvis" in text
+            or "jarv" in text
+            or "hey jarvis" in text
+        ):
 
             print(
                 "\nJARVIS activated"
@@ -27,7 +34,13 @@ def wait_for_wake_word():
 
             return "jarvis"
 
-        if WAKE_WORD_2 in text:
+        # FRIDAY
+
+        if (
+            "friday" in text
+            or "fri day" in text
+            or "hey friday" in text
+        ):
 
             print(
                 "\nFRIDAY activated"
