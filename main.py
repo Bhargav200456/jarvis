@@ -1,5 +1,6 @@
+import sys
+
 from core.assistant import Assistant
 
-assistant = Assistant()
-
-assistant.start()
+if __name__ == "__main__":
+    Assistant(text_mode="--text" in sys.argv).start()
